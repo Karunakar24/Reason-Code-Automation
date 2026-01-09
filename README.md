@@ -80,10 +80,6 @@ This project included an **interactive business dashboard** used by internal tea
 - coverage computation approach
 - synthetic examples where applicable
 
-📌 **Optional image to include:**  
-`images/dashboard_placeholder.png`  
-*(A generic mock dashboard or placeholder image — no real data)*
-
 ---
 
 ## 📦 Project Scope & Scale
